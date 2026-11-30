@@ -1,0 +1,6 @@
+{
+  "name": "Hemos - Emergency Blood Finder & Donor Engine",
+  "description": "Emergency blood donor network and real-time dispatch engine prototype. Connecting critical blood requests with nearby verified voluntary donors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

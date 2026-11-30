@@ -1,11 +1,13 @@
-<div align="center">
+# Hemos - Emergency Blood Finder & Donor Engine
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Frontend-only responsive web app prototype with simulated WebSocket dispatches, real blood compatibility engine, and 4 stakeholder portals (Donor, Requester, Hospital, Admin).
 
-  <h1>Built with AI Studio</h2>
+## Quick Start
+1. Install dependencies:
+   npm install
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+2. Start development server:
+   npm run dev
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+3. Build for production:
+   npm run build
