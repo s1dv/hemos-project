@@ -1,0 +1,62 @@
+<h1>Admin Dashboard</h1>
+<p style="color:#64748b; margin-bottom:1.5rem;">
+  Real-time statistics for the Hemos platform.
+</p>
+
+<!-- ── Stats Grid ──────────────────────────────────────────────────────── -->
+<div class="stats-grid" style="margin-bottom:1.5rem;">
+  <div class="card stat-card">
+    <div class="value"><%= stats.totalDonors %></div>
+    <div class="label">Registered Donors</div>
+  </div>
+  <div class="card stat-card">
+    <div class="value"><%= stats.totalRequests %></div>
+    <div class="label">Blood Requests</div>
+  </div>
+  <div class="card stat-card">
+    <div class="value"><%= stats.totalDonations %></div>
+    <div class="label">Donations Completed</div>
+  </div>
+  <div class="card stat-card">
+    <div class="value"><%= stats.totalHospitals %></div>
+    <div class="label">Partner Hospitals</div>
+  </div>
+</div>
+
+<!-- ── Breakdown ───────────────────────────────────────────────────────── -->
+<div class="card">
+  <h2>Blood Group Distribution</h2>
+  <table style="width:100%; margin-top:.75rem; border-collapse:collapse;">
+    <thead>
+      <tr style="text-align:left; border-bottom:2px solid #e2e8f0;">
+        <th style="padding:.5rem 0;">Blood Group</th>
+        <th style="padding:.5rem 0;">Donors</th>
+      </tr>
+    </thead>
+    <tbody>
+      <% if (stats.bloodGroups && stats.bloodGroups.length) { %>
+        <% stats.bloodGroups.forEach(function(group) { %>
+          <tr style="border-bottom:1px solid #f1f5f9;">
+            <td style="padding:.4rem 0;">
+              <span class="badge badge-red"><%= group._id %></span>
+            </td>
+            <td><%= group.count %></td>
+          </tr>
+        <% }); %>
+      <% } else { %>
+        <tr>
+          <td colspan="2" style="padding:.4rem 0; color:#94a3b8;">
+            No donor data available yet.
+          </td>
+        </tr>
+      <% } %>
+    </tbody>
+  </table>
+</div>
+
+<div class="card">
+  <h2>Recent Activity</h2>
+  <p style="margin-top:.5rem; color:#94a3b8;">
+    Detailed activity logs will be available once the system is fully operational.
+  </p>
+</div>

@@ -1,0 +1,63 @@
+<h1>Welcome to Hemos</h1>
+<p style="color:#64748b; margin-bottom:1.5rem;">
+  Blood Donation Management System — API Server
+</p>
+
+<div class="card">
+  <h2>API Status</h2>
+  <p style="margin-top:.5rem;">
+    Server is
+    <span class="badge badge-green">Online</span>
+    &nbsp;—&nbsp;
+    Environment: <strong><%= env %></strong>
+  </p>
+</div>
+
+<div class="card">
+  <h2>Quick Links</h2>
+  <ul style="margin-top:.5rem; padding-left:1.25rem;">
+    <li><a href="/api/health">GET /api/health</a> — Health check endpoint</li>
+    <li><a href="/dashboard">Dashboard</a> — Server-side rendered admin dashboard</li>
+    <li><a href="<%= frontendUrl %>">Frontend App</a> — React client application</li>
+  </ul>
+</div>
+
+<div class="card">
+  <h2>API Endpoints</h2>
+  <table style="width:100%; margin-top:.75rem; border-collapse:collapse;">
+    <thead>
+      <tr style="text-align:left; border-bottom:2px solid #e2e8f0;">
+        <th style="padding:.5rem 0;">Method</th>
+        <th style="padding:.5rem 0;">Route</th>
+        <th style="padding:.5rem 0;">Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr style="border-bottom:1px solid #f1f5f9;">
+        <td style="padding:.4rem 0;"><span class="badge badge-green">GET</span></td>
+        <td><code>/api/health</code></td>
+        <td>Health check</td>
+      </tr>
+      <tr style="border-bottom:1px solid #f1f5f9;">
+        <td style="padding:.4rem 0;"><span class="badge badge-yellow">POST</span></td>
+        <td><code>/api/auth/register</code></td>
+        <td>Register a new user</td>
+      </tr>
+      <tr style="border-bottom:1px solid #f1f5f9;">
+        <td style="padding:.4rem 0;"><span class="badge badge-yellow">POST</span></td>
+        <td><code>/api/auth/login</code></td>
+        <td>Log in &amp; receive JWT</td>
+      </tr>
+      <tr style="border-bottom:1px solid #f1f5f9;">
+        <td style="padding:.4rem 0;"><span class="badge badge-green">GET</span></td>
+        <td><code>/api/auth/google</code></td>
+        <td>Google OAuth sign-in</td>
+      </tr>
+      <tr>
+        <td style="padding:.4rem 0;"><span class="badge badge-green">GET</span></td>
+        <td><code>/api/auth/me</code></td>
+        <td>Current authenticated user</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
